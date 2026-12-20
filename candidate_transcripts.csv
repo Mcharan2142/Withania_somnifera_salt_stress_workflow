@@ -1,0 +1,8 @@
+transcript,direction,log2FC,padj,mean_count,matching_mirna
+g12784.t1,Down,-1.38,3.45e-6,129.2,tae-miR1134-3p
+g14531.t1,Down,-0.71,2.69e-5,427.7,mtr-miR2673a-5p;mtr-miR2673b-5p
+g30352.t1,Up,7.71,8.13e-7,22.3,mtr-miR2673a-5p;mtr-miR2673b-5p
+g30352.t2,Down,-7.65,2.41e-6,15.5,mtr-miR2673a-5p;mtr-miR2673b-5p
+g30918.t1,Up,0.68,0.0145,4845.8,ath-miR5021-5p
+g549.t1,Up,1.87,1.14e-4,379.8,gma-miR319c-5p
+g9180.t1,Down,-8.05,3.89e-5,20.5,pab-miR166c-5p;pab-miR166d-3p;ptc-miR166c-5p
